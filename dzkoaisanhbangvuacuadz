@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/god-impnminh23/hcbb_hubend/refs/heads/main/real.content"))()
